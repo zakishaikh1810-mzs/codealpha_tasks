@@ -1,0 +1,17 @@
+// Local sample data. Replace with an API call when your backend is ready.
+const products = [
+  { id: 1, name: "Wireless Headphones", category: "Electronics", price: 129.99, rating: 4.7, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80", description: "Premium over-ear headphones with active noise cancellation and 30-hour battery life." },
+  { id: 2, name: "Classic Analog Watch", category: "Accessories", price: 189, rating: 4.6, image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80", description: "Minimalist stainless steel watch with sapphire glass and leather strap." },
+  { id: 3, name: "Running Sneakers", category: "Fashion", price: 94.5, rating: 4.5, image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80", description: "Lightweight breathable running shoes with responsive cushioning." },
+  { id: 4, name: "Travel Backpack", category: "Accessories", price: 74, rating: 4.4, image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80", description: "Water-resistant 25L backpack with laptop sleeve and hidden pockets." },
+  { id: 5, name: "Polarized Sunglasses", category: "Accessories", price: 59.99, rating: 4.3, image: "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=800&q=80", description: "UV400 polarized lenses in a timeless lightweight frame." },
+  { id: 6, name: "Smart Fitness Band", category: "Electronics", price: 49.9, rating: 4.2, image: "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?auto=format&fit=crop&w=800&q=80", description: "Heart-rate, sleep and step tracking with a 14-day battery." },
+  { id: 7, name: "Mirrorless Camera", category: "Electronics", price: 899, rating: 4.8, image: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80", description: "24MP mirrorless camera with 4K video and fast autofocus." },
+  { id: 8, name: "Leather Handbag", category: "Fashion", price: 155, rating: 4.6, image: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80", description: "Hand-stitched genuine leather tote with spacious interior." },
+  { id: 9, name: "Denim Jacket", category: "Fashion", price: 84, rating: 4.4, image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80", description: "Washed classic-fit denim jacket, a wardrobe essential." },
+  { id: 10, name: "Ceramic Table Lamp", category: "Home", price: 64.5, rating: 4.5, image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80", description: "Warm-glow minimalist lamp that suits any living room or desk." },
+  { id: 11, name: "Cozy Armchair", category: "Home", price: 329, rating: 4.7, image: "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=800&q=80", description: "Scandinavian-style armchair with solid wood legs and soft fabric." },
+  { id: 12, name: "Bluetooth Speaker", category: "Electronics", price: 79, rating: 4.5, image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80", description: "Portable 360° speaker with deep bass and waterproof body." },
+];
+export const categories = ["All", ...new Set(products.map((p) => p.category))];
+export default products;
